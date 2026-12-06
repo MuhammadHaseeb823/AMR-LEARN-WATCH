@@ -1,0 +1,9 @@
+variant,seeds,photos_tested,complete,accuracy_mean,seed_min,seed_max,ci95_low,ci95_high,chance
+species_asis,6,950,True,0.766,0.737,0.801,0.702,0.823,0.053
+species_gray,5,950,True,0.664,0.623,0.7,0.596,0.728,0.053
+species_masked_plate,5,950,True,0.741,0.703,0.756,0.677,0.804,0.053
+agar_asis,5,950,True,0.999,0.997,1.0,0.998,1.0,0.333
+within_mac,5,350,True,0.761,0.714,0.814,0.658,0.847,0.143
+within_blood,5,550,True,0.703,0.675,0.742,0.615,0.783,0.091
+lr_colour,1,950,True,0.531,0.531,0.531,0.457,0.605,0.053
+lr_colour_texture,1,950,True,0.606,0.606,0.606,0.533,0.68,0.053
