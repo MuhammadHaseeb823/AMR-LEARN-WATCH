@@ -1,6 +1,6 @@
 # Follow-up experiments (final run, 6 December 2026)
 
-Results reported in Table 4 and Figure 6 of the paper on hidden limitations of colony-image classifiers, and on the Model evidence page of AMR-LEARN 1.1.
+Results reported in Table 4 and Figure 6 of the paper on hidden limitations of colony-image classifiers, and on the Model evidence page of AMR-LEARN (release v1.0.2).
 
 - `AMR_LEARN_shortcut_experiments.ipynb`: the notebook (Kaggle, two T4 GPUs). It downloads the Jilin images (Zenodo 10.5281/zenodo.18256864, version 2), matches them to the 151 isolates and five folds of the paper (the fold list is embedded), and trains ResNet-18 (ImageNet weights, 224 px, 8 epochs, AdamW 3e-4, batch 32). Step 17 reads the dataset's colony annotations (`label.zip`; the same 59,221 colonies are supplied in four file formats and one format is used, so that no colony is counted twice).
 - `results_summary.csv`: accuracy mean, range of seed means and isolate-resampled 95% interval for each experiment (photograph level).

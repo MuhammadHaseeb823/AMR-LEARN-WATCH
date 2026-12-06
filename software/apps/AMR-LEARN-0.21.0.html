@@ -1666,7 +1666,7 @@ body[data-edition="learn"] #ovInvSum,body[data-edition="learn"] #roleSelect,body
 <li><strong>Try it:</strong> Load synthetic example fills the log with clearly labelled made-up data.</li>
 </ol>
 <p>Limits: the rules were checked only with constructed cases, not in a laboratory. The drift check is exploratory. A status is a prompt to look, not a finding.</p>
-<h3>Model evidence, heat map and what-if tests (version 1.1)</h3>
+<h3>Model evidence, heat map and what-if tests </h3>
 <p>The <strong>Model evidence</strong> tab on the Reliability page shows the pooled cross-validation confusion matrix (rows true species, columns the species the model named, grouped by agar; press a cell for details), a data sheet for the training set, the version and SHA-256 fingerprints of the two model files, and a short shortcut-learning module with six questions and a downloadable worksheet. After you ask the whole-plate model about a photograph, the collapsed panel <strong>Where the model looked and what-if tests</strong> can draw a heat map of the evidence for one class (a weighted sum of the last feature maps, equivalent to Grad-CAM at that layer) and re-ask the model on four altered copies of your photo (greyscale, background masked, colonies only, colonies hidden). These are single-photograph teaching demonstrations; they are not evidence about the model in general, and a heat map is not proof of what the model uses. <strong>Download report</strong> saves a readable record of one answer (no photograph) with the version, the stated limits and the cross-validation context. Nothing is sent anywhere.</p>
 </section>
 
@@ -1905,15 +1905,14 @@ body[data-edition="learn"] #ovInvSum,body[data-edition="learn"] #roleSelect,body
 </main>
 
 <footer>
-  AMR-LEARN v<span data-appver></span> — teaching and research demonstration only. Synthetic data, generated locally in your browser. Not for clinical diagnosis, prescribing, or real surveillance reporting.
-</footer>
+  AMR-LEARN v<span data-appver></span> — teaching and research demonstration only. Synthetic data, generated locally in your browser. Not for clinical diagnosis, prescribing, or real surveillance reporting.<br>Created by Muhammad Haseeb Tariq.</footer>
 
 <script>
 /* Single source for version labels, and one safe wrapper for browser storage. */
 const EDITION=(document.querySelector('meta[name="amr-edition"]')||{}).content||"learn";
 const EDS={learn:["overview","lab","edu","reliability","evidence","paths","help","ref"],watch:["overview","trends","warn","stew","invest","lab","valid","reliability","evidence","reports","help","ref"]};
 const ED_PAGES=EDS[EDITION]||EDS.learn;
-const APP={ version:"1.1", edition:EDITION, engine:"prototype 0.8", ruleset:"browser-rules-1", detector:"MA + EWMA + CUSUM", ref:"AWaRe (embedded)" };
+const APP={ version:"1.0", edition:EDITION, engine:"prototype 0.8", ruleset:"browser-rules-1", detector:"MA + EWMA + CUSUM", ref:"AWaRe (embedded)" };
 function lsGet(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:v; }catch(e){ return d; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 
@@ -6544,7 +6543,7 @@ function methodsText(){
 
 /* ---- What's new ---- */
 const NEWS=[
- ["1.1","Teaching tools added around the unchanged classifier: a heat map of where the model looked and what-if tests (greyscale, background masked, colonies only, colonies hidden) on the whole-plate model; an interactive confusion matrix grouped by agar; a data sheet and file fingerprints; a downloadable plain report; and a shortcut-learning module with a quiz and worksheet. The classifier, its thresholds and both model files are unchanged."],
+ ["1.0, December update","Teaching tools added around the unchanged classifier: a heat map of where the model looked and what-if tests (greyscale, background masked, colonies only, colonies hidden) on the whole-plate model; an interactive confusion matrix grouped by agar; a data sheet and file fingerprints; a downloadable plain report; and a shortcut-learning module with a quiz and worksheet. The classifier, its thresholds and both model files are unchanged."],
  ["1.0","A redesigned interface for both applications: sidebar layout, search palette, Manual and Reference with a help link on every page, colour-blind-safe charts with read-outs and figure export, explanations for headline numbers, an evidence ladder, a Methods paragraph generator, display modes and a high-contrast theme, a Simulator page and rule playground (WATCH), Learning paths with confidence tracking and a model card (LEARN), and a Trusted external resources list of plain links. Detector, rule and model logic is unchanged from the previously tested builds (AMR-WATCH 0.23.0, AMR-LEARN 0.21.0). Also added: an optional AI second opinion (AMR-LEARN photographs) and AI assistant (AMR-WATCH questions), each with a follow-up chat and file attachments, off by default and using your own provider key; and, in AMR-LEARN, a plain-language photo check and an optional tidy-up of badly framed photographs. Also added to both: a Save as text file button on answers and an AST quality-control log (reference strains, your own target ranges) on the Reliability page. The Stewardship page, the Real photographs and Worked cases tabs, the colour-similarity list and several surveillance-only tabs were removed from AMR-LEARN."]
 ];
 function newsHtml(){ return '<ul class="wn">'+NEWS.map(n=>'<li><b>'+n[0]+'</b> — '+n[1]+'</li>').join("")+'</ul>'; }
@@ -7658,7 +7657,7 @@ function build(){
   +'<tr><th scope="row">Isolates per species</th><td>'+CM.order.map(function(c){ return '<em>'+esc(nm(c))+'</em> ('+esc(c)+') '+ISO[c]; }).join('; ')+'.</td></tr>'
   +'<tr><th scope="row">Not covered</th><td>Other laboratories, cameras, media, strains and species. A two-class version did not transfer to photographs from another laboratory in the paper’s external test.</td></tr></tbody></table></div>'
   +'<div class="v13sec"><h4>3. Versions and file fingerprints</h4><table class="v13tab"><tbody>'
-  +'<tr><th scope="row">Application</th><td>AMR-LEARN '+esc(ver())+'. The classifier code path (<code>forward</code>) and both model files are unchanged from version 1.0; version 1.1 adds read-only tools around it.</td></tr>'
+  +'<tr><th scope="row">Application</th><td>AMR-LEARN '+esc(ver())+'. The classifier code path (<code>forward</code>) and both model files are unchanged from the first release; the Model evidence tools are read-only and added around it.</td></tr>'
   +'<tr><th scope="row">Whole-plate model file</th><td><code>amr_image_model.js</code>, SHA-256 <code>358462a2a148553529415b9eb7651393ad3db1e52ab1ea44225d60c70fd7a1cb</code></td></tr>'
   +'<tr><th scope="row">Colony-crop model file</th><td><code>amr_image_model_crop.js</code>, SHA-256 <code>03496cffaa68c805e281d5d1c33adf8c710de89bf32f3b8ba54d7105d76f030b</code></td></tr>'
   +'<tr><th scope="row">Deployed model</th><td>One ResNet-18 trained on a single random split (598 training photographs), not any of the five cross-validation models. The cross-validated figures above describe the training procedure.</td></tr>'

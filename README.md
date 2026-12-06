@@ -14,7 +14,7 @@ Two browser applications for teaching and research demonstration (AMR-WATCH is o
 - AMR-LEARN: https://muhammadhaseeb823.github.io/AMR-LEARN-WATCH/software/apps/AMR-LEARN-0.21.0.html
 - AMR-WATCH: https://muhammadhaseeb823.github.io/AMR-LEARN-WATCH/software/apps/AMR-WATCH-0.23.0.html
 
-The file names keep their original version numbers so that earlier links keep working. The version shown inside AMR-LEARN is 1.1 and inside AMR-WATCH 1.0.
+The file names keep their original version numbers so that earlier links keep working. The version shown inside both applications is 1.0.
 
 ## Run them on your computer
 Download all the files in `software/apps/` (both HTML files and the two model files) into one folder and open the HTML file in a current browser. Nothing to install. AMR-LEARN also needs `amr_image_model.js` and `amr_image_model_crop.js` in the same folder.
@@ -25,9 +25,9 @@ By default everything runs in your browser and nothing is sent anywhere. Setting
 Two optional features can contact an outside service, and only after you switch them on with your own key: an explanation layer (Evidence page) and the **AI second opinion** (AMR-LEARN photographs) or **AI assistant** (AMR-WATCH questions). The AI add-on asks for explicit consent each time, sends only the photo or text shown in its panel, plus any follow-up messages and files you choose to attach in its chat, to the provider you choose (OpenAI, Google Gemini, Anthropic Claude or any OpenAI-compatible address), holds your key in memory in the tab only, and labels every answer as AI-generated and not validated. Never enter patient-identifiable information. See `docs/AI_ADDON.md`.
 
 ## Version numbers
-AMR-LEARN shows version **1.1** and AMR-WATCH **1.0**, the public release numbers. **0.21.0** (AMR-LEARN) and **0.23.0** (AMR-WATCH) are the internal engine versions that appear in the file names and that the papers and tests refer to. Release tags on GitHub and Zenodo (v1.1.0 for this release) number the package as a whole.
+Both applications show version **1.0**, the public interface number. The repository release that carries this update is **v1.0.2**. **0.21.0** (AMR-LEARN) and **0.23.0** (AMR-WATCH) are the internal engine versions that appear in the file names and that the papers and tests refer to. Release tags on GitHub and Zenodo (v1.0.2 for this release) number the package as a whole.
 
-## New in AMR-LEARN 1.1: Model evidence (Reliability page)
+## New in this release (v1.0.2) for AMR-LEARN: Model evidence (Reliability page)
 - **Confusion matrix**: pooled held-out predictions of the 19-species cross-validation (950 photographs), with counts or percentages, a plain-language reading of each cell and the agar of each species. 229 of 230 errors stay within the same agar.
 - **Two tasks kept apart (Laboratory page)**: a panel at the top separates Task 1, identification (which organism?), from Task 2, AMR assessment (which antibiotics are likely to work?). The image model names a species only and says nothing about resistance; interpretation of S, I and R results uses no image and no model.
 - **Calibration plot**: stated top probability against observed accuracy for the same pooled held-out predictions (six groups, with a table). The model is overconfident in every group from 50% upward.
