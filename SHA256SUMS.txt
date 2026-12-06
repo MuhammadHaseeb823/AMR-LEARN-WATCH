@@ -20,8 +20,8 @@ f081f5a3e2521e89938d80ccb6f0c405e35c36333c15f4dc09bcf5487a5280e5  ./docs/images/
 5a8ef48285565c90e32d5c8e57a48dad5ecf7f23c2cbb65645e07f4440eedeaa  ./docs/images/watch-overview-mobile.png
 08c713ba7087570dcbd57977b721a4338b4bc178d87e06ca8bbc4a4394552579  ./docs/images/watch-simulator-light.png
 beeb505cdaa2bd86dc0074d5b7fcd5e51faf0d7e7f47dc0606eb2c833771d838  ./docs/images/watch-trends-light.png
-c678e7233b3b89cb6c90c6c0df30bed86b967c9fa3385765d0803e0254e800b3  ./software/apps/AMR-LEARN-0.21.0.html
-57d0ef9a55b4383052ce52cef029792793e02bec709c4c00f6fed43b34ba198f  ./software/apps/AMR-WATCH-0.23.0.html
+98ac23c68bafb790e556c35e035b8d676310be296c35bd6ee085ca07328fdb67  ./software/apps/AMR-LEARN-0.21.0.html
+3ef34ec74e3c00d70719ca9bea857c2d64005c82da94959ff277e417c79d43fe  ./software/apps/AMR-WATCH-0.23.0.html
 358462a2a148553529415b9eb7651393ad3db1e52ab1ea44225d60c70fd7a1cb  ./software/apps/amr_image_model.js
 03496cffaa68c805e281d5d1c33adf8c710de89bf32f3b8ba54d7105d76f030b  ./software/apps/amr_image_model_crop.js
 a5299aa2506e0e46b255b86eadf7eae6115960e661b6fbf31987dfed0d11bf2d  ./software/experiments/AMR_LEARN_shortcut_experiments.ipynb
