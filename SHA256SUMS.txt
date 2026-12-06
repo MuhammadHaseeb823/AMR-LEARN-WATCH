@@ -5,7 +5,7 @@ c6c9c628adf64bd5a25597ccd67a11a24c2770978a58612a3a0eb0de8f696608  ./CITATION.cff
 c14858799066401132524f8ff762c40d2c8567ed27fbfcde6193bc069ae900a8  ./docs/AI_ADDON.md
 9d0d1d4fdc886b3c78572a6c99da93dad884ceac2dbcfed1245390e03084d426  ./docs/AI_EVAL_PLAN.md
 95548f2b143b2c1cefe1333e31b503f6761d34e80edff55d6638607ab09b78f3  ./docs/THIRD_PARTY_NOTICES.md
-231eb8db4c5ed633ab062194b0cca348469aba590c77f8f5754c42127cabfd95  ./docs/VERIFICATION.md
+955fb0e3600bc76230e017e57d837e127a21bc23c4e79ace42550daede316a6e  ./docs/VERIFICATION.md
 3927ee9d9e5001771aaefcf959103e14fd60527a1d296013b81aa80fe9c23034  ./docs/images/demo-learn.mp4
 7d68c3a535f4ada9fe1362c916d6865ad5582989f7208ca42a57d513e599df74  ./docs/images/demo-watch.mp4
 2655493fc20d1ecdb084bbc41c35c494b2796c54a495440a4d5ec1dd141a7dfb  ./docs/images/learn-laboratory-light.png
@@ -20,8 +20,8 @@ f081f5a3e2521e89938d80ccb6f0c405e35c36333c15f4dc09bcf5487a5280e5  ./docs/images/
 5a8ef48285565c90e32d5c8e57a48dad5ecf7f23c2cbb65645e07f4440eedeaa  ./docs/images/watch-overview-mobile.png
 08c713ba7087570dcbd57977b721a4338b4bc178d87e06ca8bbc4a4394552579  ./docs/images/watch-simulator-light.png
 beeb505cdaa2bd86dc0074d5b7fcd5e51faf0d7e7f47dc0606eb2c833771d838  ./docs/images/watch-trends-light.png
-98ac23c68bafb790e556c35e035b8d676310be296c35bd6ee085ca07328fdb67  ./software/apps/AMR-LEARN-0.21.0.html
-3ef34ec74e3c00d70719ca9bea857c2d64005c82da94959ff277e417c79d43fe  ./software/apps/AMR-WATCH-0.23.0.html
+5eca62b8c280cf23ecbf190e02db0720703ff29dec56827951f68403177b41bb  ./software/apps/AMR-LEARN-0.21.0.html
+4e066e98d1885f8fefd1eb004b3916dd31d449177dae34b341ffdeec25a6ebb6  ./software/apps/AMR-WATCH-0.23.0.html
 358462a2a148553529415b9eb7651393ad3db1e52ab1ea44225d60c70fd7a1cb  ./software/apps/amr_image_model.js
 03496cffaa68c805e281d5d1c33adf8c710de89bf32f3b8ba54d7105d76f030b  ./software/apps/amr_image_model_crop.js
 a5299aa2506e0e46b255b86eadf7eae6115960e661b6fbf31987dfed0d11bf2d  ./software/experiments/AMR_LEARN_shortcut_experiments.ipynb

@@ -43,7 +43,10 @@ AMR-LEARN (release v1.0.2), experiments update (6 December 2026): the follow-up 
 Both applications, labelling update (6 December 2026): the displayed version of both applications is 1.0 (AMR-LEARN previously showed 1.1); both footers now carry "Created by Muhammad Haseeb Tariq"; two manual sentences that mentioned version 1.1 were reworded. Page text only: the classifier code, both model files and the detector code are unchanged. After the change: in-app self-tests 80 of 80 (AMR-LEARN) and 99 of 99 (AMR-WATCH); automated accessibility scan (axe-core, WCAG 2 A and AA) with no violations; no script errors and no horizontal overflow at 390 and 1440 px width in Chromium. AMR-WATCH differs from the previous push only in the footer line. The repository release that carries this update is v1.0.2.
 
 ## 6 December 2026: help and manual update (AMR-LEARN)
-The manual and help pages now describe the follow-up experiments (Model evidence, section 1c) and the separate identification and AMR-assessment panels. The version shown when the app cannot read it is 1.0. Self-tests 80/80, axe 0 violations, no horizontal overflow at 390 and 1440 px. SHA-256 of AMR-LEARN-0.21.0.html now begins 98ac23c6.
+The manual and help pages now describe the follow-up experiments (Model evidence, section 1c) and the separate identification and AMR-assessment panels. The version shown when the app cannot read it is 1.0. Self-tests 80/80, axe 0 violations, no horizontal overflow at 390 and 1440 px. SHA-256 of AMR-LEARN-0.21.0.html now begins 5eca62b8.
 
 ## 6 December 2026: link to ClinQC Pro
-The footers of both apps now link to ClinQC Pro (laboratory quality control, https://muhammadhaseeb823.github.io/Clinqc-Pro/). No analysis code changed. Self-tests 80/80 (AMR-LEARN) and 99/99 (AMR-WATCH), axe 0 violations. New SHA-256 values begin 98ac23c6 (AMR-LEARN) and 3ef34ec7 (AMR-WATCH).
+The footers of both apps now link to ClinQC Pro (laboratory quality control, https://muhammadhaseeb823.github.io/Clinqc-Pro/). No analysis code changed. Self-tests 80/80 (AMR-LEARN) and 99/99 (AMR-WATCH), axe 0 violations. New SHA-256 values begin 5eca62b8 (AMR-LEARN) and 4e066e98 (AMR-WATCH).
+
+## 6 December 2026: ClinQC Pro AST QC link
+The footers (and the AMR-LEARN manual and AMR-WATCH sidebar) now link directly to the AST QC page of ClinQC Pro. Self-tests 80/80 and 99/99, axe 0 violations. SHA-256 values begin 5eca62b8 (AMR-LEARN) and 4e066e98 (AMR-WATCH).

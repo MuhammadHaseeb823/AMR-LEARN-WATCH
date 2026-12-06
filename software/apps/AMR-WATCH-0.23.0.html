@@ -1834,7 +1834,7 @@ html.dens-present{font-size:20px !important;} html.dens-present .glance,html.den
 </main>
 
 <footer>
-  AMR-WATCH v<span data-appver></span> — teaching and research demonstration only. Synthetic data, generated locally in your browser. Not for clinical diagnosis, prescribing, or real surveillance reporting.<br>Created by Muhammad Haseeb Tariq.<br>Related tool: <a href="https://muhammadhaseeb823.github.io/Clinqc-Pro/" target="_blank" rel="noopener">ClinQC Pro</a> (laboratory quality control).</footer>
+  AMR-WATCH v<span data-appver></span> — teaching and research demonstration only. Synthetic data, generated locally in your browser. Not for clinical diagnosis, prescribing, or real surveillance reporting.<br>Created by Muhammad Haseeb Tariq.<br>Related tool: <a href="https://muhammadhaseeb823.github.io/Clinqc-Pro/" target="_blank" rel="noopener">ClinQC Pro</a> (laboratory quality control) and its <a href="https://muhammadhaseeb823.github.io/Clinqc-Pro/#astqc" target="_blank" rel="noopener">AST QC page</a> for reference-strain checks of the susceptibility tests behind these results.</footer>
 
 <script>
 /* Single source for version labels, and one safe wrapper for browser storage. */
@@ -6160,7 +6160,7 @@ side.appendChild(nav);
 $$("a",nav).forEach(a=>{ const k=a.dataset.page, t=a.textContent.trim(); a.innerHTML=svg(IC[k]||IC.overview)+'<span class="lbl">'+t+'</span>'; a.title=t; });
 const hl=$('a[data-page="help"]',nav); if(hl){ const g=document.createElement("div"); g.className="sb-group"; g.textContent="Support"; nav.insertBefore(g,hl); }
 const ss=$("#statusStrip"); if(ss) side.appendChild(ss);
-const foot=document.createElement("div"); foot.className="sb-foot"; foot.innerHTML='<span class="dot"></span>Runs in your browser<br>Synthetic data<div class="sb-id"><b>'+NAME+'</b> <span>v'+((typeof APP!=="undefined"&&APP.version)||"1.0")+'</span><br>Built by Muhammad Haseeb Tariq<br>Nov 2026</div>'; side.appendChild(foot);
+const foot=document.createElement("div"); foot.className="sb-foot"; foot.innerHTML='<span class="dot"></span>Runs in your browser<br>Synthetic data<div class="sb-id"><b>'+NAME+'</b> <span>v'+((typeof APP!=="undefined"&&APP.version)||"1.0")+'</span><br>Built by Muhammad Haseeb Tariq<br>Nov 2026<br><a href="'+'https://muhammadhaseeb823.github.io/Clinqc-Pro/#astqc'+'" target="_blank" rel="noopener">ClinQC Pro: AST QC</a></div>'; side.appendChild(foot);
 const tog=document.createElement("button"); tog.id="sbToggle"; tog.type="button"; tog.title="Collapse or expand the sidebar ( [ )"; tog.innerHTML=svg(IC.chev).replace("<svg",'<svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"')+'<span class="lbl">Collapse</span>'; side.appendChild(tog);
 function setCollapsed(v){ document.body.classList.toggle("sb-collapsed",v); store.set(NAME+".sb",v?"1":"0"); }
 tog.addEventListener("click",()=>setCollapsed(!document.body.classList.contains("sb-collapsed")));
